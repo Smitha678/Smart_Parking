@@ -1,0 +1,9 @@
+Vehicle Number: KA01AB1234 | Type: Car | Hours: 2 | Amount: ₹100
+Vehicle Number: KA09XY5678 | Type: Bike | Hours: 1 | Amount: ₹20
+Vehicle Number: KA11TR9090 | Type: Truck | Hours: 3 | Amount: ₹300Vehicle Number: KA54123 | Type: Car | Hours: 1 | Amount: ₹50.0
+Vehicle Number: KA202345 | Type: Bike | Hours: 1 | Amount: ₹20.0
+Vehicle Number: KA543128 | Type: Car | Hours: 1.0 | Amount: ₹50.0
+Vehicle Number: KA61778 | Type: Car | Hours: 1.0 | Amount: ₹50.0
+Vehicle Number: KA45162 | Type: Bike | Hours: 1.0 | Amount: ₹20.0
+Vehicle Number: 123 | Type: Bike | Hours: 1.0 | Amount: ₹20.0
+Vehicle Number: 452 | Type: Car | Hours: 1.0 | Amount: ₹50.0
