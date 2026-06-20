@@ -148,6 +148,6 @@ Different vehicle types are managed through a common `Vehicle` reference.
 
 ## Author
 
-Smitha
+Smitha Neeralagi
 
-Computer Science Student | Java Developer
+Computer Science Student
